@@ -2,3 +2,14 @@
 a.active {
     font-weight: bold;
 }
+
+img {
+    height: 500px;
+    margin-bottom: 50px;
+    border-radius: 20px;
+}
+
+body {
+  max-width: 500px;
+  margin: 0 auto;
+}
