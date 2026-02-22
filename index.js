@@ -15,18 +15,18 @@ ScrollReveal().reveal('#image2', {
     });
 
 ScrollReveal().reveal('#image3', {
-     delay: 1000,
+     delay: 2000,
      distance: '100px',
      origin: 'right',
     });
 
 ScrollReveal().reveal('#image4', {
-     delay: 1000,
+     delay: 2000,
      scale: 5,
     });
 
 ScrollReveal().reveal('#image5', {
-     delay: 1000,
+     delay: 2000,
      distance: '100px',
      origin: 'bottom',
     });
